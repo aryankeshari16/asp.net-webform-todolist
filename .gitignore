@@ -1,0 +1,18 @@
+﻿# Visual Studio / ASP.NET
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.log
+*.pdb
+*.cache
+*.zip
+*.publishsettings
+*.publishproj
+.vscode/
+node_modules/
